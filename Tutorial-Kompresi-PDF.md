@@ -1,5 +1,5 @@
-### Tutorial kompresi satu file PDF
+### Kompresi satu file PDF
 
 
 
-### Tutorial kompresi banyak file PDF
+### Kompresi banyak file PDF
