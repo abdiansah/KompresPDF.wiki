@@ -1,1 +1,38 @@
-teerr
+Pada gambar di atas dapat dilihat tampilan aplikasi Kompres PDF yang dibagi menjadi 4 bagian, yaitu:
+
+    1. Pilihan lokasi file atau folder
+    2. Pilihan jenis kompresi
+    3. Informasi hasil kompresi
+    4. Tombol operasi
+
+Keempat bagian tersebut akan dijelaskan secara detail pada sub-bab berikutnya.
+
+### Lokasi File atau Folder
+
+Kompres PDF dapat digunakan untuk mengkompresi satu atau lebih banyak file PDF sekali proses. Untuk memudahkan pengguna maka dibuatkan pilihan apakah pengguna hanya akan mengkompres satu file atau banyak file.
+
+Pada bagian ini terdapat empat komponen, yaitu:
+
+    1. Item pilihan “File”
+    2. Item pilihan “Folder”
+    3. Kotak isian
+    4. Tombol [Buka]
+
+Jika pengguna memilih item “File” kemudian menekan tombol [Buka] maka akan muncul kotak dialog yang memudahkan pengguna mencari file PDF yang akan dikompresi. Kompres PDF secara otomatis hanya akan menampilkan file yang betipe PDF saja. Setelah ditekan tombol [Ok/Open], maka lokasi file yang dipilih akan tampil di kotak isian (lihat Gambar di atas). Sebaliknya, jika pengguna memilih item “folder” maka lokasi folder yang akan tampil di kotak isian (lihat Gambar bawah).
+
+3.2. Jenis Kompresi
+
+Kompres PDF menyediakan 4 jenis kompresi berdasarkan kualitas DPI. Berikut bebeapa penjelasan singkat dari keempat jenis kompresi:
+
+    1. Screen memiliki DPI yang paling kecil yaitu 72 DPI. Kompresi menggunakan jenis ini akan lebih kecil ukuran PDF kompresi tapi kualitas keterbacaan lebih rendah, bahkan ada beberapa yang kurang terbaca dengan jelas.
+    2. E-Book dengan 150 DPI menjadi pilihan bawaan Kompres PDF karena hasilnya lumayan kecil tetapi masih mampu untuk dibaca. Jenis ini sering digunakan sebagai standar kompresi PDF.
+    3. Pre-Press dengan DPI sebesar 300 menjadi standar untuk dokumen atau e-book yang akan dicetak.
+    4. Print menggunakan DPI tertinggi dan menjadi standar percetakan. PDF yang akan dikompresi dengan jenis ini juga berukuran sangat besar.
+
+Biasanya file PDF yang berisi banyak gambar akan lebih terlihat pengaruh kompresinya dibandingkan dengan yang berisi banyak tulisan teks (tulisan). Ukuran file hasil kompresi pada file PDF yang banyak gambar akan sangat banyak berkurang.
+
+Ada beberapa kasus di mana ukuran file hasil kompresi tidak berubah atau sama dengan ukuran file aslinya. Hal ini bisa disebabkan file asli tersebut telah dikompresi sehingga tidak terjadi perubahan. 
+
+Selain itu, terdapat juga kasus ukuran file kompresi malah lebih besar dari file aslinya. Hal ini belum diktahui penyebabnya.
+
+Kompres PDF menjadikan jenis E-Book sebagai pilihan bawaan (default) hal ini berdasarkan beberapa percobaan dan pengalaman melakukan kompresi file PDF.
