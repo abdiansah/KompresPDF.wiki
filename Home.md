@@ -1,4 +1,4 @@
-# KOMPRES PDF
+# Kompres PDF
 
 ## 1.1. Tentang Aplikasi
 
