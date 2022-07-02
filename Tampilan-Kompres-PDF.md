@@ -1,3 +1,5 @@
+![Tampilan PDF Kompres](https://github.com/abdiansah/KompresPDF/blob/main/gbr/kompre-pdf-nomor.png)
+
 Pada gambar di atas dapat dilihat tampilan aplikasi Kompres PDF yang dibagi menjadi 4 bagian, yaitu:
 
     1. Pilihan lokasi file atau folder
