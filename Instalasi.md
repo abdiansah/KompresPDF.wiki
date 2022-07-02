@@ -37,4 +37,4 @@ Berikut langkah-langkah instalasi kode sumber Kompres PDF:
     4. Jalankan file main.py dengan cara: python3 main.py
     5. Aplikasi Kompres PDF siap digunakan
 
-Jika ada kendala saat proses instasi, silakan buka issue di Github[1](https://github.com/abdiansah/KompresPDF/wiki/Instalasi-Kompres-PDF/_edit#sdfootnote1sym) supaya bisa dibantu oleh pembuat atau pengguna lain.
+Jika ada kendala saat proses instasi, silakan buka issue di Github supaya bisa dibantu oleh pembuat atau pengguna lain.
