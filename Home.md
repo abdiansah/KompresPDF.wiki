@@ -1,5 +1,7 @@
 **Kompres PDF**
 
+![Kompres PDF](https://github.com/abdiansah/KompresPDF/blob/main/gbr/logo-kompres-pdf.png)
+
 Saat ini, format PDF hampir digunakan untuk berbagai kebutuhan dokumen, seperti dokumen kerja, buku elektronik (e-book), artikel, dan berbagai file yang dibutuhkan untuk diunggah ke Internet. File PDF sering dijadikan sebagai dokumen standar untuk pertukaran file via jaringan Internet. Pada beberapa kasus, file PDF yang berukuran besar dapat menghambat proses pertukaran tersebut. Oleh karena itu diperlukan aplikasi kompresi PDF sehingga dapat menghemat ruang memori dan mempercepat proses pertukaran.
 
 Berbagai macam aplikasi kompresi PDF sudah banyak tersedia di pasaran, baik yang berbasis desktop maupun Web. Kelemahan aplikasi kompresi PDF yang berbasis desktop hanya menyediakan fitur standar dan terbatas, untuk memperoleh fitur lebih maka harus bayar. Sedangkan yang berbasis web hanya mampu mengkompresi satu file PDF untuk sekali proses.
