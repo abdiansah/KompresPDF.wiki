@@ -1,4 +1,4 @@
-# Kompres PDF
+**Kompres PDF**
 
 Saat ini, format PDF hampir digunakan untuk berbagai kebutuhan dokumen, seperti dokumen kerja, buku elektronik (e-book), artikel, dan berbagai file yang dibutuhkan untuk diunggah ke Internet. File PDF sering dijadikan sebagai dokumen standar untuk pertukaran file via jaringan Internet. Pada beberapa kasus, file PDF yang berukuran besar dapat menghambat proses pertukaran tersebut. Oleh karena itu diperlukan aplikasi kompresi PDF sehingga dapat menghemat ruang memori dan mempercepat proses pertukaran.
 
