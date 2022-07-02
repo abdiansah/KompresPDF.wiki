@@ -20,7 +20,7 @@ Pada bagian ini terdapat empat komponen, yaitu:
     3. Kotak isian
     4. Tombol [Buka]
 
-Jika pengguna memilih item “File” kemudian menekan tombol [Buka] maka akan muncul kotak dialog yang memudahkan pengguna mencari file PDF yang akan dikompresi. Kompres PDF secara otomatis hanya akan menampilkan file yang betipe PDF saja. Setelah ditekan tombol [Ok/Open], maka lokasi file yang dipilih akan tampil di kotak isian (lihat Gambar di atas). Sebaliknya, jika pengguna memilih item “folder” maka lokasi folder yang akan tampil di kotak isian (lihat Gambar bawah).
+Jika pengguna memilih item “File” kemudian menekan tombol [Buka] maka akan muncul kotak dialog yang memudahkan pengguna mencari file PDF yang akan dikompresi. Kompres PDF secara otomatis hanya akan menampilkan file yang betipe PDF saja. Setelah ditekan tombol [Ok/Open], maka lokasi file yang dipilih akan tampil di kotak isian. Sebaliknya, jika pengguna memilih item “folder” maka lokasi folder yang akan tampil di kotak isian.
 
 **JENIS KOMPRESI**
 
@@ -46,3 +46,17 @@ Ada beberapa kasus di mana ukuran file hasil kompresi tidak berubah atau sama de
 Selain itu, terdapat juga kasus ukuran file kompresi malah lebih besar dari file aslinya. Hal ini belum diktahui penyebabnya.
 
 Kompres PDF menjadikan jenis E-Book sebagai pilihan bawaan (default) hal ini berdasarkan beberapa percobaan dan pengalaman melakukan kompresi file PDF.
+
+**INFORMASI HASIL KOMPRESI**
+
+Bagian ini akan mencatat seluruh informasi hasil dari kompresi. Ada beberapa informasi yang dicatat seperti: lokasi file atau folder yang berisi file PDF, jenis kompresi yang digunakan, ukuran file PDF asli, ukuran file PDF hasil kompresi, total ukuran file PDF dalam suatu folder sebelum dan setelah dikompresi. 
+
+**TOMBOL OPERASI**
+
+Bagian ini berisi tombol-tombol operasi. Ada 6 tombol operasi, yaitu: [Kompres PDF], [Buka Lokasi File/Folder], [Reset], [Manual], [Info], dan [keluar].
+
+Tombol [Kompres PDF] digunakan untuk melakukan kompresi PDF. Tombol ini akan memberikan peringatan jika pengguna belum memilih file atau folder PDF yang akan dikompresi.
+
+Tombol [Buka Lokasi File/Folder] digunakan untuk membuka lokasi file atau folder PDF menggunakan aplikasi file eksplorer seperti Windows Explorer atau Dolphin (Linux). Pada Gambar di bawah dapat dilihat contoh file eksplorer Dolphin yang membuka lokasi file PDF hasil kompresi file PDF dari Gambar sebelumnya.
+
+Selanjutnya, tombol [Reset] bertujuan untuk mengembalikan keadaan tampilan seperti awal, tombol [Manual] untuk membuka file manual bertipe PDF yang saat ini sedang dibaca, tombol [Info] untuk menampilkan informasi singkat aplikasi Kompres PDF, dan terakhir tombol [Keluar] untuk menghentikan aplikasi.
