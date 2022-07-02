@@ -6,6 +6,8 @@ Saat ini, format PDF hampir digunakan untuk berbagai kebutuhan dokumen, seperti 
 
 Berbagai macam aplikasi kompresi PDF sudah banyak tersedia di pasaran, baik yang berbasis desktop maupun Web. Kelemahan aplikasi kompresi PDF yang berbasis desktop hanya menyediakan fitur standar dan terbatas, untuk memperoleh fitur lebih maka harus bayar. Sedangkan yang berbasis web hanya mampu mengkompresi satu file PDF untuk sekali proses.
 
+![GUI Kompres PDF](https://github.com/abdiansah/KompresPDF/blob/main/gbr/hasil-komporesi-file.png)
+
 Aplikasi Kompres PDF mencoba mengatasi kelemahan-kelemahan di atas, yaitu dengan menjadikan aplikasi ini open-source sehingga bisa ditambahkan lebih banyak fitur oleh programmer lain. Selain itu, aplikasi ini mampu melakukan kompresi untuk banyak file PDF sekali proses.
 Untuk versi perdana (versi 1.0.0) ada dua fitur unggulan Kompres PDF, yaitu:
 
